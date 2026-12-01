@@ -3,10 +3,10 @@
  "longName": "NVIDIA Corporation",
  "currency": "USD",
  "financialCurrency": "USD",
- "marketCap": 3633882071040,
- "trailingPE": 16.16434,
- "forwardPE": 9.06278,
- "priceToBook": 13.604231,
+ "marketCap": 3683624943616,
+ "trailingPE": 16.385607,
+ "forwardPE": 9.186837,
+ "priceToBook": 13.790454,
  "revenueGrowth": 1.032,
  "earningsGrowth": 1.077,
  "trailingEps": 9.31,
@@ -14,6 +14,6 @@
  "quoteType": "EQUITY",
  "exchange": "NMS",
  "earningsDates": [
-  "2026-11-17"
+  "2027-02-24"
  ]
 }

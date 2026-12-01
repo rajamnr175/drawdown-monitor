@@ -3,14 +3,17 @@
  "longName": "MiniMax Group Inc.",
  "currency": "HKD",
  "financialCurrency": "USD",
- "marketCap": 38450806784,
+ "marketCap": 38869889024,
  "trailingPE": null,
- "forwardPE": -5.7870626,
- "priceToBook": 3.2676418,
+ "forwardPE": -5.8501368,
+ "priceToBook": 3.3032565,
  "revenueGrowth": 2.831,
  "earningsGrowth": null,
  "trailingEps": -46.5,
  "forwardEps": -19.025196,
  "quoteType": "EQUITY",
- "exchange": "HKG"
+ "exchange": "HKG",
+ "earningsDates": [
+  "2027-03-01"
+ ]
 }

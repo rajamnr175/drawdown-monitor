@@ -3,10 +3,10 @@
  "longName": "Applied Optoelectronics, Inc.",
  "currency": "USD",
  "financialCurrency": "USD",
- "marketCap": 3712554752,
+ "marketCap": 3819665152,
  "trailingPE": null,
- "forwardPE": 12.17262,
- "priceToBook": 1.640199,
+ "forwardPE": 12.52381,
+ "priceToBook": 1.68752,
  "revenueGrowth": 1.275,
  "earningsGrowth": null,
  "trailingEps": -0.38,
@@ -14,6 +14,6 @@
  "quoteType": "EQUITY",
  "exchange": "NGM",
  "earningsDates": [
-  "2026-11-05"
+  "2027-02-25"
  ]
 }

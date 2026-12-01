@@ -3,17 +3,17 @@
  "longName": "Cerebras Systems Inc.",
  "currency": "USD",
  "financialCurrency": "USD",
- "marketCap": 22900635648,
+ "marketCap": 24193413120,
  "trailingPE": null,
- "forwardPE": 50.71111,
- "priceToBook": 2.4941773,
+ "forwardPE": 53.602673,
+ "priceToBook": 2.6349776,
  "revenueGrowth": 0.553,
  "earningsGrowth": null,
- "trailingEps": -5.17,
- "forwardEps": 1.85837,
+ "trailingEps": -5.43,
+ "forwardEps": 1.85737,
  "quoteType": "EQUITY",
  "exchange": "NMS",
  "earningsDates": [
-  "2026-11-12"
+  "2027-03-18"
  ]
 }
