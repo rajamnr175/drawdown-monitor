@@ -3,17 +3,17 @@
  "longName": "Nanya Technology Corporation",
  "currency": "TWD",
  "financialCurrency": "TWD",
- "marketCap": 1273126060032,
- "trailingPE": 7.260921,
- "forwardPE": 2.9351256,
- "priceToBook": 3.1009965,
+ "marketCap": 1233448599552,
+ "trailingPE": 6.4530683,
+ "forwardPE": 2.8436515,
+ "priceToBook": 3.004353,
  "revenueGrowth": 6.117,
  "earningsGrowth": 47.76,
- "trailingEps": 50.82,
+ "trailingEps": 55.4,
  "forwardEps": 125.71864,
  "quoteType": "EQUITY",
  "exchange": "TAI",
  "earningsDates": [
-  "2027-01-18"
+  "2027-01-13"
  ]
 }
