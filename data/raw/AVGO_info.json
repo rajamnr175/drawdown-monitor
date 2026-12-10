@@ -3,17 +3,17 @@
  "longName": "Broadcom Inc.",
  "currency": "USD",
  "financialCurrency": "USD",
- "marketCap": 1489563549696,
- "trailingPE": 37.823032,
- "forwardPE": 16.16275,
- "priceToBook": 14.943013,
- "revenueGrowth": 0.855,
- "earningsGrowth": 2.153,
- "trailingEps": 8.25,
- "forwardEps": 19.30612,
+ "marketCap": 1510233341952,
+ "trailingPE": 40.148476,
+ "forwardPE": 16.405046,
+ "priceToBook": 15.150369,
+ "revenueGrowth": 0.967,
+ "earningsGrowth": 0.846,
+ "trailingEps": 7.88,
+ "forwardEps": 19.28492,
  "quoteType": "EQUITY",
  "exchange": "NMS",
  "earningsDates": [
-  "2026-12-09"
+  "2027-03-03"
  ]
 }
