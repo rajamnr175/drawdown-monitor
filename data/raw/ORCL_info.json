@@ -3,17 +3,17 @@
  "longName": "Oracle Corporation",
  "currency": "USD",
  "financialCurrency": "USD",
- "marketCap": 302978859008,
- "trailingPE": 15.231975,
- "forwardPE": 8.802608,
- "priceToBook": 4.753473,
- "revenueGrowth": 0.296,
- "earningsGrowth": 0.545,
- "trailingEps": 6.38,
- "forwardEps": 11.03991,
+ "marketCap": 336915136512,
+ "trailingPE": 18.441126,
+ "forwardPE": 9.918633,
+ "priceToBook": 4.0627465,
+ "revenueGrowth": 0.376,
+ "earningsGrowth": -0.249,
+ "trailingEps": 5.86,
+ "forwardEps": 10.89515,
  "quoteType": "EQUITY",
  "exchange": "NYQ",
  "earningsDates": [
-  "2026-12-14"
+  "2027-03-11"
  ]
 }
