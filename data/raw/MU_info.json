@@ -3,17 +3,17 @@
  "longName": "Micron Technology, Inc.",
  "currency": "USD",
  "financialCurrency": "USD",
- "marketCap": 975827828736,
- "trailingPE": 11.567469,
- "forwardPE": 4.219549,
- "priceToBook": 7.0274625,
+ "marketCap": 915176947712,
+ "trailingPE": 7.2737684,
+ "forwardPE": 3.913576,
+ "priceToBook": 6.5906825,
  "revenueGrowth": 3.793,
  "earningsGrowth": 10.595,
- "trailingEps": 74.33,
- "forwardEps": 203.7682,
+ "trailingEps": 110.86,
+ "forwardEps": 206.0443,
  "quoteType": "EQUITY",
  "exchange": "NMS",
  "earningsDates": [
-  "2026-12-17"
+  "2027-03-24"
  ]
 }
