@@ -5,12 +5,12 @@
  "financialCurrency": "CNY",
  "marketCap": 229653987328,
  "trailingPE": null,
- "forwardPE": -40.486015,
+ "forwardPE": -38.66125,
  "priceToBook": 40.461983,
  "revenueGrowth": 3.997,
  "earningsGrowth": null,
- "trailingEps": -11.02,
- "forwardEps": -11.633647,
+ "trailingEps": -11.2,
+ "forwardEps": -12.18274,
  "quoteType": "EQUITY",
  "exchange": "HKG"
 }
