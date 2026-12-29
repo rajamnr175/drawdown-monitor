@@ -3,17 +3,17 @@
  "longName": "Kioxia Holdings Corporation",
  "currency": "JPY",
  "financialCurrency": "JPY",
- "marketCap": 14139048067072,
- "trailingPE": 12.0915165,
+ "marketCap": 13843386335232,
+ "trailingPE": 11.607526,
  "forwardPE": null,
- "priceToBook": 4.826509,
+ "priceToBook": 4.7255816,
  "revenueGrowth": 4.532,
  "earningsGrowth": 32.48,
- "trailingEps": 731.67,
+ "trailingEps": 746.24,
  "forwardEps": null,
  "quoteType": "EQUITY",
  "exchange": "JPX",
  "earningsDates": [
-  "2027-01-28"
+  "2027-01-29"
  ]
 }
