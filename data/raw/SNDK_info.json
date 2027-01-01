@@ -3,17 +3,17 @@
  "longName": "Sandisk Corporation",
  "currency": "USD",
  "financialCurrency": "USD",
- "marketCap": 97382842368,
- "trailingPE": 5.7224083,
- "forwardPE": 2.4223154,
- "priceToBook": 5.4348516,
+ "marketCap": 95356633088,
+ "trailingPE": 5.3561378,
+ "forwardPE": 2.371915,
+ "priceToBook": 5.3217707,
  "revenueGrowth": 3.779,
  "earningsGrowth": 69.096,
- "trailingEps": 14.95,
+ "trailingEps": 15.64,
  "forwardEps": 35.31745,
  "quoteType": "EQUITY",
  "exchange": "NMS",
  "earningsDates": [
-  "2027-02-10"
+  "2027-01-28"
  ]
 }
